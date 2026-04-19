@@ -1,0 +1,20 @@
+﻿{
+  "name": "openclaw-joke-writing-pack",
+  "version": "1.0.0",
+  "description": "Five AI-powered skills for writing original jokes in different styles",
+  "author": "Skills Company",
+  "license": "MIT",
+  "skillsmp": {
+    "type": "skill-pack",
+    "tier": "premium",
+    "price": 10,
+    "skills": [
+      "skills/one-liner-jokes",
+      "skills/knock-knock-jokes",
+      "skills/puns-wordplay",
+      "skills/situational-jokes",
+      "skills/kids-jokes"
+    ]
+  }
+}
+
